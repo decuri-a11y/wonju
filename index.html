@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<!-- saved from url=(0044)https://www.genspark.ai/api/files/s/wQsqULKF -->
+<html lang="ko" data-theme="light"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>제5회 2026 원주시 주민자치 한마당 체육대회 경품추첨 요약 보고서</title>
+    <link rel="stylesheet" href="./제5회 2026 원주시 주민자치 한마당 체육대회 경품추첨 요약 보고서_files/pico.min.css">
+    <link href="./제5회 2026 원주시 주민자치 한마당 체육대회 경품추첨 요약 보고서_files/pretendard.css" rel="stylesheet">
+    <style>
+      :root {
+        --color-east: #ff7043; /* 주황/핑크 계열 */
+        --color-west: #ab47bc; /* 보라 계열 */
+        --color-south: #26a69a; /* 초록 계열 */
+        --color-north: #42a5f5; /* 파랑 계열 */
+        --color-bg-light: #f9f9f9;
+        --color-text: #333333;
+      }
+
+      body {
+        font-family: 'Pretendard', sans-serif;
+        max-width: 880px;
+        margin: 0 auto;
+        padding: 32px 80px;
+        position: relative;
+        box-sizing: border-box;
+        color: var(--color-text);
+        background-color: #ffffff;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        color: #2c3e50;
+        margin-top: 0;
+      }
+
+      /* 1) 상단 히어로 영역 */
+      .hero-section {
+        background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+        padding: 40px 20px;
+        border-radius: 16px;
+        text-align: center;
+        margin-bottom: 32px;
+        color: #333;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+      .hero-section h1 {
+        margin: 0 0 10px 0;
+        font-size: 28px;
+        font-weight: 800;
+        color: #222;
+        line-height: 1.3;
+      }
+      .hero-section p {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 600;
+        color: #444;
+      }
+
+      /* 🚨 주의사항 박스 */
+      .warning-box {
+        background-color: #fff3f3;
+        border: 4px solid #ff4d4f;
+        border-radius: 12px;
+        padding: 24px;
+        margin-bottom: 32px;
+        text-align: center;
+      }
+      .warning-box h2 {
+        color: #ff4d4f;
+        margin-bottom: 16px;
+        font-size: 24px;
+        font-weight: 800;
+      }
+      .warning-box p {
+        margin: 5px 0;
+        font-size: 18px;
+        font-weight: 700;
+        color: #d9363e;
+      }
+
+      /* 2) KPI 카드 */
+      .kpi-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 40px;
+        justify-content: space-between;
+      }
+      .kpi-card {
+        flex: 1 1 calc(20% - 12px);
+        min-width: 120px;
+        background: #ffffff;
+        border: 2px solid #eee;
+        border-radius: 12px;
+        padding: 20px 10px;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+      }
+      .kpi-card h3 {
+        font-size: 14px;
+        color: #7f8c8d;
+        margin-bottom: 10px;
+        font-weight: 700;
+      }
+      .kpi-card p {
+        font-size: 24px;
+        font-weight: 800;
+        color: #2c3e50;
+        margin: 0;
+      }
+      .kpi-card.highlight {
+        background: #fdfefe;
+        border-color: #f1c40f;
+      }
+      .kpi-card.highlight h3 {
+        color: #d4ac0d;
+      }
+      .kpi-card.highlight p {
+        color: #b7950b;
+      }
+
+      /* 3) 팀별 경품 추첨 횟수 섹션 */
+      .section-title {
+        font-size: 22px;
+        font-weight: 800;
+        border-bottom: 3px solid #2c3e50;
+        padding-bottom: 10px;
+        margin-bottom: 24px;
+        margin-top: 48px;
+      }
+
+      .team-chart-container {
+        background: var(--color-bg-light);
+        padding: 24px;
+        border-radius: 12px;
+        margin-bottom: 32px;
+      }
+      .team-row {
+        display: flex;
+        align-items: center;
+        margin-bottom: 16px;
+      }
+      .team-row:last-child {
+        margin-bottom: 0;
+      }
+      .team-label {
+        width: 80px;
+        font-weight: 800;
+        font-size: 18px;
+      }
+      .team-bar-wrapper {
+        flex-grow: 1;
+        background: #e0e0e0;
+        height: 32px;
+        border-radius: 16px;
+        margin: 0 16px;
+        position: relative;
+      }
+      .team-bar {
+        height: 100%;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        padding-left: 12px;
+        color: white;
+        font-weight: bold;
+        font-size: 14px;
+      }
+      .team-value {
+        width: 60px;
+        text-align: right;
+        font-weight: 800;
+        font-size: 20px;
+      }
+
+      /* 팀별 색상 적용 */
+      .color-east {
+        color: var(--color-east);
+      }
+      .bg-east {
+        background-color: var(--color-east);
+      }
+      .color-west {
+        color: var(--color-west);
+      }
+      .bg-west {
+        background-color: var(--color-west);
+      }
+      .color-south {
+        color: var(--color-south);
+      }
+      .bg-south {
+        background-color: var(--color-south);
+      }
+      .color-north {
+        color: var(--color-north);
+      }
+      .bg-north {
+        background-color: var(--color-north);
+      }
+
+      .team-total {
+        text-align: right;
+        font-size: 24px;
+        font-weight: 800;
+        margin-top: 16px;
+        padding-top: 16px;
+        border-top: 2px dashed #ccc;
+        color: #e74c3c;
+      }
+
+      /* 4) 동별 경품 추첨 횟수 섹션 */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 32px;
+      }
+      th,
+      td {
+        padding: 12px;
+        border-bottom: 1px solid #eee;
+        text-align: center;
+        vertical-align: middle;
+      }
+      th {
+        background-color: #f1f2f6;
+        font-weight: 700;
+        color: #2f3640;
+      }
+      .td-align-left {
+        text-align: left;
+      }
+      .dong-bar-wrapper {
+        width: 100%;
+        background: #f1f2f6;
+        height: 16px;
+        border-radius: 8px;
+      }
+      .dong-bar {
+        height: 100%;
+        border-radius: 8px;
+      }
+      .badge {
+        padding: 4px 10px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 700;
+        color: white;
+        display: inline-block;
+      }
+
+      /* 5) 현장 운영 실적 */
+      .ops-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .ops-list li {
+        background: var(--color-bg-light);
+        margin-bottom: 12px;
+        padding: 16px 20px;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        border-left: 6px solid #f39c12;
+      }
+      .ops-list li::before {
+        content: '🎉';
+        margin-right: 12px;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1) 상단 히어로 영역 -->
+    <div class="hero-section">
+      <h1>제5회 2026 원주시 주민자치 한마당 체육대회</h1>
+      <p>경품추첨 요약 보고서</p>
+    </div>
+
+    <!-- 주의사항 박스 (필수 문구) -->
+    <div class="warning-box">
+      <h2>주의사항</h2>
+      <p>총 177회 경품 추첨 진행</p>
+      <p>추첨이 됬으나 자리에 없어서 경품을 못타신 분들의 횟수도 포함되어 있습니다.</p>
+      <p>(즉, 실제 경품 수령은 더 균일하게 배포 되었습니다. ^^)</p>
+    </div>
+
+    <!-- 2) KPI 카드 -->
+    <div class="kpi-container">
+      <div class="kpi-card">
+        <h3>오전 총 응모자</h3>
+        <p>337명</p>
+      </div>
+      <div class="kpi-card">
+        <h3>오후 4시 응모자</h3>
+        <p>230명</p>
+      </div>
+      <div class="kpi-card highlight">
+        <h3>총 추첨 횟수</h3>
+        <p>177회</p>
+      </div>
+      <div class="kpi-card">
+        <h3>라이브 재생수</h3>
+        <p>206회</p>
+      </div>
+      <div class="kpi-card">
+        <h3>총 시청자수</h3>
+        <p>149명</p>
+      </div>
+    </div>
+
+    <!-- 3) 팀별 경품 추첨 횟수 섹션 -->
+    <h2 class="section-title">팀별 경품 추첨 현황</h2>
+    <div class="team-chart-container">
+      <!-- 남팀 (최다) -->
+      <div class="team-row">
+        <div class="team-label color-south">남팀</div>
+        <div class="team-bar-wrapper">
+          <div class="team-bar bg-south" style="width: 100%"></div>
+        </div>
+        <div class="team-value color-south">56회</div>
+      </div>
+      <!-- 북팀 -->
+      <div class="team-row">
+        <div class="team-label color-north">북팀</div>
+        <div class="team-bar-wrapper">
+          <div class="team-bar bg-north" style="width: 80.3%"></div>
+          <!-- 45/56 -->
+        </div>
+        <div class="team-value color-north">45회</div>
+      </div>
+      <!-- 동팀 -->
+      <div class="team-row">
+        <div class="team-label color-east">동팀</div>
+        <div class="team-bar-wrapper">
+          <div class="team-bar bg-east" style="width: 71.4%"></div>
+          <!-- 40/56 -->
+        </div>
+        <div class="team-value color-east">40회</div>
+      </div>
+      <!-- 서팀 -->
+      <div class="team-row">
+        <div class="team-label color-west">서팀</div>
+        <div class="team-bar-wrapper">
+          <div class="team-bar bg-west" style="width: 64.2%"></div>
+          <!-- 36/56 -->
+        </div>
+        <div class="team-value color-west">36회</div>
+      </div>
+
+      <div class="team-total">합계 177회</div>
+    </div>
+
+    <!-- 4) 동별 경품 추첨 횟수 섹션 -->
+    <h2 class="section-title">동별 경품 추첨 상세 내역</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 15%">소속팀</th>
+          <th style="width: 20%">행정동</th>
+          <th style="width: 15%">추첨 횟수</th>
+          <th style="width: 50%; text-align: left">비율 시각화</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="badge bg-south">남팀</span></td>
+          <td>귀래면</td>
+          <td><strong>16회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-south" style="width: 100%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-east">동팀</span></td>
+          <td>개운동</td>
+          <td><strong>15회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-east" style="width: 93.7%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-south">남팀</span></td>
+          <td>단구동</td>
+          <td><strong>13회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-south" style="width: 81.2%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-west">서팀</span></td>
+          <td>학성동</td>
+          <td><strong>12회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-west" style="width: 75%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-north">북팀</span></td>
+          <td>소초면</td>
+          <td><strong>12회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-north" style="width: 75%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-west">서팀</span></td>
+          <td>무실동</td>
+          <td><strong>11회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-west" style="width: 68.7%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-east">동팀</span></td>
+          <td>태장1동</td>
+          <td><strong>11회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-east" style="width: 68.7%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-north">북팀</span></td>
+          <td>호저면</td>
+          <td><strong>11회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-north" style="width: 68.7%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-north">북팀</span></td>
+          <td>우산동</td>
+          <td><strong>10회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-north" style="width: 62.5%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-south">남팀</span></td>
+          <td>흥업면</td>
+          <td><strong>10회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-south" style="width: 62.5%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-south">남팀</span></td>
+          <td>명륜1동</td>
+          <td><strong>9회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-south" style="width: 56.2%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-west">서팀</span></td>
+          <td>일산동</td>
+          <td><strong>8회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-west" style="width: 50%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-south">남팀</span></td>
+          <td>판부면</td>
+          <td><strong>8회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-south" style="width: 50%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-east">동팀</span></td>
+          <td>반곡관설동</td>
+          <td><strong>7회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-east" style="width: 43.7%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-east">동팀</span></td>
+          <td>봉산동</td>
+          <td><strong>7회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-east" style="width: 43.7%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-north">북팀</span></td>
+          <td>중앙동</td>
+          <td><strong>6회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-north" style="width: 37.5%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-north">북팀</span></td>
+          <td>태장2동</td>
+          <td><strong>6회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-north" style="width: 37.5%"></div></div>
+          </td>
+        </tr>
+        <tr>
+          <td><span class="badge bg-west">서팀</span></td>
+          <td>명륜2동</td>
+          <td><strong>5회</strong></td>
+          <td class="td-align-left">
+            <div class="dong-bar-wrapper"><div class="dong-bar bg-west" style="width: 31.2%"></div></div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 5) 현장 운영 및 배포 실적 섹션 -->
+    <h2 class="section-title">현장 운영 및 배포 실적</h2>
+    <ul class="ops-list">
+      <li>선착순 등록자 250명 선풍기 지급 완료</li>
+      <li>MC 재량 현장 배포: 계란 100판 / 곽휴지 50세트</li>
+      <li>우승팀 커피 지급 완료</li>
+      <li>노래자랑 우승자 시상금 70만원 지급 완료</li>
+    </ul>
+  <script defer="" src="./제5회 2026 원주시 주민자치 한마당 체육대회 경품추첨 요약 보고서_files/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;4edd5f8ec12a48cfa682ab8261b80a79&quot;,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+
+</body></html>
